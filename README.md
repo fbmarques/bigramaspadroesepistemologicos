@@ -1,4 +1,4 @@
-# A estrutura conceitual e lexical da Ciência da Informação: padrões epistemológicos e discursivos em bigramas
+# A estrutura conceitual e lexical da Ciência da Informação: padrões epistemológicos e discursivos em bigramas 
 
 # Lista de bigramas excluidos
 bigramas_excluir = {
