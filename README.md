@@ -45,7 +45,7 @@ bigramas_excluir = {
 
 
 }
-
+ 
 
 # Dicionário de agrupamentos (sinônimos para padronizar)
 agrupamentos = {
